@@ -6,20 +6,20 @@
   "piano9",
   "domani"
  ],
- "primo_giorno": "2026-12-23",
+ "primo_giorno": "2026-12-22",
  "calendario": {
-  "2026-12-23": "bivio/ep1",
-  "2026-12-24": "piano9/ep1",
-  "2026-12-25": "domani/ep1",
-  "2026-12-26": "bivio/ep2",
-  "2026-12-27": "piano9/ep2",
-  "2026-12-28": "domani/ep2",
-  "2026-12-29": "bivio/ep3",
-  "2026-12-30": "piano9/ep3",
-  "2026-12-31": "domani/ep3",
-  "2027-01-01": "bivio/ep4",
-  "2027-01-02": "piano9/ep4",
-  "2027-01-03": "domani/ep4"
+  "2026-12-22": "bivio/ep1",
+  "2026-12-23": "piano9/ep1",
+  "2026-12-24": "domani/ep1",
+  "2026-12-25": "bivio/ep2",
+  "2026-12-26": "piano9/ep2",
+  "2026-12-27": "domani/ep2",
+  "2026-12-28": "bivio/ep3",
+  "2026-12-29": "piano9/ep3",
+  "2026-12-30": "domani/ep3",
+  "2026-12-31": "bivio/ep4",
+  "2027-01-01": "piano9/ep4",
+  "2027-01-02": "domani/ep4"
  },
  "episodi": {
   "bivio/ep1": {

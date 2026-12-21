@@ -2,7 +2,7 @@
 Storie a bivio per Instagram @dilemmando. Tre storie in parallelo, un video al giorno alle 19:00 (Europe/Rome), ogni storia torna ogni 3 giorni. **Ogni storia dura 4 episodi**, poi se ne inventano altre 3.
 
 ## Quando NON fare nulla
-Se la data di domani viene prima di `primo_giorno` in stato.json (23 dicembre 2026), o in calendario c'e' un ep1 con post_id: niente produzione e niente storie nuove, chiudere in una riga. Le 3 storie nuove si inventano solo la sera del 3 gennaio 2027 (e poi ogni 12 giorni, la sera dell'ultimo ep4).
+Se la data di domani viene prima di `primo_giorno` in stato.json (22 dicembre 2026), o in calendario c'e' un ep1 con post_id: niente produzione e niente storie nuove, chiudere in una riga. Le 3 storie nuove si inventano solo la sera del 2 gennaio 2027 (e poi ogni 12 giorni, la sera dell'ultimo ep4).
 
 ## Regole di gioco
 - Gli episodi 1, 2 e 3 finiscono con una scelta A/B. L'episodio 4 e' il finale: niente scelta, annuncia la storia nuova.
