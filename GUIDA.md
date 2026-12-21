@@ -6,6 +6,7 @@ Se la data di domani viene prima di `primo_giorno` in stato.json (22 dicembre 20
 
 ## Controlli di ogni sera (anche quando non c'e' nulla da produrre)
 Verificare con Zernio che l'episodio di oggi sia uscito alle 19:00 e che il primo commento con il sondaggio ci sia. Se manca o e' fallito, dirlo all'utente con l'errore; non ripubblicare se il post e' gia' online.
+Controllare anche la scadenza dell'accesso Instagram con `accounts_get_all_accounts_health` (tokenExpiresAt). Se mancano meno di 14 giorni e la data non si e' spostata in avanti, avvisare ogni sera l'utente: deve ricollegare Instagram da zernio.com > Connections (gratis, 2 minuti). Dal 15 febbraio 2027 ricordargli anche di aggiornare il connettore Zernio a https://mcp.zernio.com/v2/mcp entro il 7 marzo 2027.
 La sera del 2 gennaio 2027, dopo l'episodio: preparare in `prodotti/` la bozza della raccolta della stagione 1 con le strade non scelte e proporla all'utente con prezzo e numeri reali della pagina. Mai mettere in vendita o pubblicare senza il suo ok.
 
 ## Regole di gioco
