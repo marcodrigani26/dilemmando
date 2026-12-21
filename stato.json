@@ -25,19 +25,19 @@
   "bivio/ep1": {
    "A": "seguo il navigatore",
    "B": "entro nel bosco",
-   "post_id": null,
+   "post_id": "6b29a08f902ecbca7f217b05",
    "voti": null
   },
   "piano9/ep1": {
    "A": "entro nella porta",
    "B": "scendo le scale",
-   "post_id": null,
+   "post_id": "6b29a09060943b6b375c481d",
    "voti": null
   },
   "domani/ep1": {
    "A": "salgo sulla barca",
    "B": "corro al faro",
-   "post_id": null,
+   "post_id": "6b29a0908e056148b3873d7e",
    "voti": null
   }
  }
