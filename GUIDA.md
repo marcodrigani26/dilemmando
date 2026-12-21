@@ -33,5 +33,9 @@ Un voto a persona: vale l'ultimo commento chiaro (A, B, "la b!", emoji 🅰️/�
 ## Strumenti pronti (collaudati)
 `pip install cairocffi opencv-python-headless scipy sherpa-onnx` se mancano. Modello completo da copiare: `episodi/prova/ep0` (testo.txt, scene.py, suoni.py). `python3 scene.py still 0 5 12 20` crea in out/ i fotogrammi da guardare; `bash motore/monta.sh episodi/<storia>/ep<n>` produce video.mp4 in circa un minuto. In scene.py chiamare `run('v',[...])`, in suoni.py salvare `out/v.wav`. `prova/ep0` non va mai pubblicato.
 
+## Copertine e hashtag
+- **Copertina**: una grafica per storia, uguale in tutti i 4 episodi, cambia solo il numero. `python3 motore/copertina.py <storia> <n>` crea copertina.jpg (per una storia nuova scrivere prima `episodi/<storia>/copertina.py`, sul modello di quelle esistenti, e guardare il risultato). Va in `platformSpecificData.instagramThumbnail` con indirizzo raw fissato al commit.
+- **Hashtag**: esattamente 5, in fondo alla didascalia, tutti legati a quello che si vede: 1-2 sull'oggetto o luogo, 2 sul genere, 1 sul formato (#storieinterattive). In italiano, realmente cercabili, niente tag generici tipo #follow o #viral. Tenere gli stessi per i 4 episodi, salvo che le statistiche dicano altro.
+
 ## Uscita
 Zernio, `posts_create_post`: video all'indirizzo raw di GitHub fissato al commit, `scheduled_for` alle 19:00 del giorno in calendario, `timezone` Europe/Rome, `platformSpecificData.firstComment` con il sondaggio. Aggiornare `stato.json` (post_id, scelte, voti). Mai due post per lo stesso episodio: controllare prima `posts_list`.
