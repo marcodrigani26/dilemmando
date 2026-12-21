@@ -47,7 +47,7 @@ def dashboard(c,t,time='03:12'):
     rr(c,640,1580,270,112,18); c.set_source_rgb(*hx('0A1418')); c.fill()
     glow(c,775,1636,230,TL,.28,.6); text(c,time if (t%1)<.6 else time.replace(':',' '),775,1668,'Inter Display',88,TL,1,True); c.restore()
 def a(c,t,d):
-    road(c,t); dashboard(c,t); tag(c,'BIVIO',1,F,CR)
+    road(c,t); dashboard(c,t); tag(c,'IL NAVIGATORE',1,F,CR)
     caption(c,t+1.2,['IL *NAVIGATORE* MI HA','CHIAMATO PER *NOME.*'],F,94,CR,0,450,acc=AM)
 def nav(c,t,d):
     road(c,t+4.5); c.set_source_rgba(0,0,0,.62); c.paint()
@@ -64,7 +64,7 @@ def nav(c,t,d):
     g=t>2.5 and int(t*17)%9==0; rr(c,180,790,470,190,26); c.set_source_rgb(*hx('071A1E')); c.fill()
     text(c,'CASA' if not g else 'C4S4',215,862,'Inter Display',56,TL,1,True,'l'); text(c,'4 min',215,950,'Inter Display',84,CR,1,True,'l')
     a_=ss(.3,.5,t); rr(c,180,1290,720,86,24); c.set_source_rgba(*AM,a_); c.fill(); text(c,'Bentornato. Ti aspettavamo.',540,1348,'Inter Display',46,NV,a_,True); c.restore(); c.restore()
-    tag(c,'BIVIO',1,F,CR)
+    tag(c,'IL NAVIGATORE',1,F,CR)
     caption(c,t,['DICE: «CASA, *4* *MINUTI*»'],F,88,CR,.1,430,acc=AM); caption(c,t,['MA CASA MIA È A *300* *KM*'],F,88,CR,3.6,560,acc=RD)
 def key(c,L,kind,col):
     c.set_line_width(26); c.set_source_rgb(*col); c.arc(0,66,52,0,7); c.stroke(); c.rectangle(-15,116,30,L); c.fill()
@@ -87,7 +87,7 @@ def keys(c,t,d):
         c.save(); c.rotate(ang+sw); c.translate(0,74); key(c,L,k,col); c.restore()
     c.save(); c.rotate(-1.05-sw); c.translate(0,80); rr(c,-62,0,124,250,24); c.set_source_rgb(*hx('B23A32')); c.fill(); c.arc(0,30,12,0,7); c.set_source_rgb(*hx('1B1A24')); c.fill()
     c.translate(20,150); c.rotate(math.pi/2); text(c,'CASA',0,0,F,66,CR); c.restore(); c.restore(); c.restore()
-    tag(c,'BIVIO',1,F,CR)
+    tag(c,'IL NAVIGATORE',1,F,CR)
     caption(c,t,['SUL SEDILE CI SONO','LE *MIE* CHIAVI'],F,92,CR,.05,440,acc=AM); caption(c,t,['PERSE NEL *2009*'],F,92,CR,3.05,680,acc=RD)
 def fork(c,t,d):
     k=ss(0,1.2,t); road(c,6*(1-math.exp(-t*1.2)),speed=1,fork=1)
@@ -104,7 +104,7 @@ def fork(c,t,d):
     c.rectangle(528,905,24,240); c.set_source_rgb(*hx('6B5535')); c.fill()
     poly(c,[(520,880),(400,880),(360,918),(400,956),(520,956)],hx('E9D9B0')); poly(c,[(560,880),(680,880),(720,918),(680,956),(560,956)],hx('E9D9B0'))
     text(c,'CASA',450,940,F,54,NV); text(c,'?',632,942,F,60,NV)
-    g=C.LinearGradient(0,1000,0,1350); g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.4); c.set_source(g); c.rectangle(0,1000,W,620); c.fill(); dashboard(c,t*.4,'03:16'); tag(c,'BIVIO',1,F,CR)
+    g=C.LinearGradient(0,1000,0,1350); g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.4); c.set_source(g); c.rectangle(0,1000,W,620); c.fill(); dashboard(c,t*.4,'03:16'); tag(c,'IL NAVIGATORE',1,F,CR)
     caption(c,t,['CHE *FACCIO?*'],F,100,CR,0,440,acc=AM)
     choices(c,t,['SEGUO IL','NAVIGATORE'],['LO SPENGO ED','ENTRO NEL BOSCO'],F,AM,TL,NV,ts=(1.6,3.9))
     if t>6.9: text(c,'Scrivi A o B nei commenti',CX,560,F,56,(1,1,1),ss(6.9,7.2,t)); text(c,'Il seguito tra 3 giorni',CX,630,F,42,CR,.8*ss(7.4,7.7,t))

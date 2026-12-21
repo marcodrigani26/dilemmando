@@ -1,7 +1,7 @@
 import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../motore'))
 from eng import *
 F='Archivo Black'; CR=hx('F2EBD5'); GN=hx('9FB08A'); RD=hx('FF4B33'); YL=hx('F4C95D'); INK=hx('12160F')
-T='PIANO 9'
+T='IL NONO PIANO'
 def seg(c,s,x,y,h,col):
     M={'0':'abcdef','1':'bc','2':'abged','3':'abgcd','4':'fgbc','5':'afgcd','6':'afgedc','7':'abc','8':'abcdefg','9':'abcdfg'}
     w=h*.52; q=h*.11

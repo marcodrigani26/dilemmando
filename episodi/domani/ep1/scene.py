@@ -1,7 +1,7 @@
 import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../../motore'))
 from eng import *
 HW='Comic Relief'; F='Bitter'; B=True; CR=hx('FFF4DC'); INK=hx('0E2A3A'); CO=hx('FF7A59'); YE=hx('FFD166'); TE=hx('3EC7C2')
-T='DOMANI'; R=random.Random(8)
+T='NON SALIRE'; R=random.Random(8)
 def sky(c,t,hz=1000,stage=0):
     A=[('17406B','F08A6B','FFD9A0'),('101F42','A8506B','F7A072')][stage]
     vgrad(c,0,hz,[(0,hx(A[0])),(.72,hx(A[1])),(1,hx(A[2]))])
