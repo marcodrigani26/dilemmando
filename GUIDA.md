@@ -20,5 +20,8 @@ Un voto a persona: vale l'ultimo commento chiaro (A, B, "la b!", emoji 🅰️/�
 5. Controllo: guardare 6-8 fotogrammi (testi tagliati, sovrapposizioni), trascrivere l'audio finale. Correggere prima di andare avanti.
 6. `video.mp4` (h264, crf 23, aac) sotto i 20 MB, commit e push.
 
+## Strumenti pronti (collaudati)
+`pip install cairocffi opencv-python-headless scipy sherpa-onnx` se mancano. Modello completo da copiare: `episodi/prova/ep0` (testo.txt, scene.py, suoni.py). `python3 scene.py still 0 5 12 20` crea in out/ i fotogrammi da guardare; `bash motore/monta.sh episodi/<storia>/ep<n>` produce video.mp4 in circa un minuto. In scene.py chiamare `run('v',[...])`, in suoni.py salvare `out/v.wav`. `prova/ep0` non va mai pubblicato.
+
 ## Uscita
 Zernio, `posts_create_post`: video all'indirizzo raw di GitHub fissato al commit, `scheduled_for` alle 19:00 del giorno in calendario, `timezone` Europe/Rome, `platformSpecificData.firstComment` con il sondaggio. Aggiornare `stato.json` (post_id, scelte, voti). Mai due post per lo stesso episodio: controllare prima `posts_list`.
