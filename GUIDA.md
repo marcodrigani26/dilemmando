@@ -4,6 +4,10 @@ Storie a bivio per Instagram @dilemmando. Tre storie in parallelo, un video al g
 ## Quando NON fare nulla
 Se la data di domani viene prima di `primo_giorno` in stato.json (22 dicembre 2026), o in calendario c'e' un ep1 con post_id: niente produzione e niente storie nuove, chiudere in una riga. Le 3 storie nuove si inventano solo la sera del 2 gennaio 2027 (e poi ogni 12 giorni, la sera dell'ultimo ep4).
 
+## Controlli di ogni sera (anche quando non c'e' nulla da produrre)
+Verificare con Zernio che l'episodio di oggi sia uscito alle 19:00 e che il primo commento con il sondaggio ci sia. Se manca o e' fallito, dirlo all'utente con l'errore; non ripubblicare se il post e' gia' online.
+La sera del 2 gennaio 2027, dopo l'episodio: preparare in `prodotti/` la bozza della raccolta della stagione 1 con le strade non scelte e proporla all'utente con prezzo e numeri reali della pagina. Mai mettere in vendita o pubblicare senza il suo ok.
+
 ## Regole di gioco
 - Gli episodi 1, 2 e 3 finiscono con una scelta A/B. L'episodio 4 e' il finale: niente scelta, annuncia la storia nuova.
 - In ogni bivio una strada e' giusta e una sbagliata, decise PRIMA di leggere i voti (trama.b64, base64, per non mettere gli spoiler in chiaro). 2 o 3 giuste su 3: finale buono. 0 o 1: la storia **fallisce**. La strada sbagliata ha sempre una conseguenza visibile.
