@@ -1,0 +1,44 @@
+{
+ "account_zernio": "6b299dff014b8edd1b73a761",
+ "ora_uscita": "19:00 Europe/Rome",
+ "ordine": [
+  "bivio",
+  "piano9",
+  "domani"
+ ],
+ "primo_giorno": "2026-12-23",
+ "calendario": {
+  "2026-12-23": "bivio/ep1",
+  "2026-12-24": "piano9/ep1",
+  "2026-12-25": "domani/ep1",
+  "2026-12-26": "bivio/ep2",
+  "2026-12-27": "piano9/ep2",
+  "2026-12-28": "domani/ep2",
+  "2026-12-29": "bivio/ep3",
+  "2026-12-30": "piano9/ep3",
+  "2026-12-31": "domani/ep3",
+  "2027-01-01": "bivio/ep4",
+  "2027-01-02": "piano9/ep4",
+  "2027-01-03": "domani/ep4"
+ },
+ "episodi": {
+  "bivio/ep1": {
+   "A": "seguo il navigatore",
+   "B": "entro nel bosco",
+   "post_id": null,
+   "voti": null
+  },
+  "piano9/ep1": {
+   "A": "entro nella porta",
+   "B": "scendo le scale",
+   "post_id": null,
+   "voti": null
+  },
+  "domani/ep1": {
+   "A": "salgo sulla barca",
+   "B": "corro al faro",
+   "post_id": null,
+   "voti": null
+  }
+ }
+}
