@@ -26,7 +26,11 @@
    "A": "seguo il navigatore",
    "B": "entro nel bosco",
    "post_id": "6b29a08f902ecbca7f217b05",
-   "voti": null
+   "voti": {
+    "A": 6,
+    "B": 3
+   },
+   "scelta": "A"
   },
   "piano9/ep1": {
    "A": "entro nella porta",
@@ -38,6 +42,12 @@
    "A": "salgo sulla barca",
    "B": "corro al faro",
    "post_id": "6b29a0908e056148b3873d7e",
+   "voti": null
+  },
+  "bivio/ep2": {
+   "A": "entro con le chiavi",
+   "B": "butto le chiavi e riparto",
+   "post_id": "6b2d987a378d608d030cd32f",
    "voti": null
   }
  },
