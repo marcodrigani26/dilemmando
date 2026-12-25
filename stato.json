@@ -36,7 +36,11 @@
    "A": "entro nella porta",
    "B": "scendo le scale",
    "post_id": "6b29a09060943b6b375c481d",
-   "voti": null
+   "voti": {
+    "A": 1,
+    "B": 3
+   },
+   "scelta": "B"
   },
   "domani/ep1": {
    "A": "salgo sulla barca",
@@ -48,6 +52,12 @@
    "A": "entro con le chiavi",
    "B": "butto le chiavi e riparto",
    "post_id": "6b2d987a378d608d030cd32f",
+   "voti": null
+  },
+  "piano9/ep2": {
+   "A": "apro la porta",
+   "B": "prendo l'ascensore",
+   "post_id": "6b2eea02040681de24fb63be",
    "voti": null
   }
  },
