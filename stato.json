@@ -46,7 +46,11 @@
    "A": "salgo sulla barca",
    "B": "corro al faro",
    "post_id": "6b29a0908e056148b3873d7e",
-   "voti": null
+   "voti": {
+    "A": 2,
+    "B": 2
+   },
+   "scelta": "A"
   },
   "bivio/ep2": {
    "A": "entro con le chiavi",
@@ -58,6 +62,12 @@
    "A": "apro la porta",
    "B": "prendo l'ascensore",
    "post_id": "6b2eea02040681de24fb63be",
+   "voti": null
+  },
+  "domani/ep2": {
+   "A": "la spengo",
+   "B": "la tengo accesa",
+   "post_id": "6b303b7e63437a5f85d42bd5",
    "voti": null
   }
  },
