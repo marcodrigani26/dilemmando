@@ -56,7 +56,11 @@
    "A": "entro con le chiavi",
    "B": "butto le chiavi e riparto",
    "post_id": "6b2d987a378d608d030cd32f",
-   "voti": null
+   "voti": {
+    "A": 1,
+    "B": 0
+   },
+   "scelta": "A"
   },
   "piano9/ep2": {
    "A": "apro la porta",
@@ -68,6 +72,12 @@
    "A": "la spengo",
    "B": "la tengo accesa",
    "post_id": "6b303b7e63437a5f85d42bd5",
+   "voti": null
+  },
+  "bivio/ep3": {
+   "A": "vado alla finestra e saluto",
+   "B": "spengo tutte le luci",
+   "post_id": "6b318d37c03b7462752169bd",
    "voti": null
   }
  },
