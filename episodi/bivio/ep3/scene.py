@@ -66,28 +66,17 @@ def room(c,t,op=0.,lamp=1.,far=0,nv=0):
     # lampada
     sw=.02*math.sin(t*1.6); c.save(); c.translate(500,-300); c.rotate(sw); c.rectangle(-3,0,6,850); c.set_source_rgb(*hx('0F0A08')); c.fill(); poly(c,[(-34,840),(34,840),(92,915),(-92,915)],hx('A8542F')); c.save(); c.translate(0,918); c.scale(1,.3); c.arc(0,0,60,0,7); c.restore(); c.set_source_rgb(*mix(hx('3A2A1A'),hx('FFC870'),lamp)); c.fill(); c.restore()
     glow(c,500,640,820,AM,.42*lamp); 
-def chiavi(c,t,d):
-    """primo piano della porta di casa, la chiave gira"""
-    z=2.55+.28*t/d; c.save(); cam(c,z,566,1090,1120); house(c,t+8,0,False); c.restore()
-    c.save(); c.translate(540+(596-566)*z,1120+(1106-1090)*z); q=ss(.45,1.0,t); c.scale(.62,.62); c.rotate(-math.pi/2+.0)
-    glow(c,0,0,420,AM,.35); c.restore()
-    c.save(); c.translate(540+30*z+205*(1-ss(0,.4,t)),1120+16*z+34); c.scale(1,1-.55*math.sin(math.pi*q)); c.rotate(math.pi/2); c.translate(0,-320); c.scale(.92,.92); key(c,210,1,hx('E3C173')); c.restore()
-    shade(c,.72); tag(c,T,3,F,CR); caption(c,t+1.2,['AVETE SCELTO','LE *CHIAVI*'],F,110,CR,0,455,acc=AM)
 def dentro(c,t,d):
-    op=1-ss(1.55,2.02,t)**2; k=ss(2.55,3.7,t); hit=max(0,1-(t-2.02)/.35) if t>2.02 else 0
-    z=1.36-.36*k+.03*t/d; x=300+240*k+7*hit*math.sin(t*90); y=1000-10*k
-    fl=1-.6*hit*(int(t*30)%2); c.save(); cam(c,z,x,y,1060); room(c,t,op,fl); c.restore()
-    shade(c,.72,820); tag(c,T,3,F,CR)
-    if t<2.6: caption(c,t,['LA PORTA SI CHIUDE','*DA* *SOLA*'],F,100,CR,.75,445,acc=RD)
-    else: caption(c,t,['DENTRO NON C\'È','*NESSUNO*'],F,104,CR,2.72,450,acc=AM)
+    fl=1-.6*max(0,1-t/.35)*(int(t*30)%2); hit=7*max(0,1-t/.35)
+    c.save(); cam(c,1.34-.10*ss(0,d,t),330+60*ss(0,d,t)+hit*math.sin(t*90),950,1060); room(c,t+4,0,fl); c.restore()
+    shade(c,.72,820); tag(c,T,3,F,CR); caption(c,t,['E IO SONO *CHIUSO*','IN CASA SUA'],F,108,CR,.05,450,acc=RD)
+    text(c,'Ha vinto la A: entro con le chiavi',CX,650,F,42,CR,.85*ss(.3,.5,t))
 def fuori(c,t,d):
-    c.save(); z=1+.05*t/d; cam(c,z,540,1100,1100); yard(c,t,t); c.restore()
-    c.set_source_rgb(*mix(FR,(0,0,0),.45))
-    c.rectangle(0,1560,W,360); c.fill(); c.rectangle(0,1560,W,16); c.set_source_rgb(*FR); c.fill()
-    c.save(); curtain(c,-30,-20,215,1640,1); curtain(c,W+30,-20,215,1640,-1); c.restore()
+    c.save(); z=1.22-.18*ss(1.2,3.2,t); cam(c,z,520,1130,1130); yard(c,t,t); c.restore()
+    c.save(); curtain(c,-30,-20,150,1960,1); curtain(c,W+30,-20,150,1960,-1); c.restore()
     glow(c,540,1900,900,AM,.16); shade(c,.7); tag(c,T,3,F,CR)
-    if t<2.0: caption(c,t,['MA FUORI C\'È *LUI*'],F,112,CR,.12,460,acc=RD)
-    else: caption(c,t,['SE NE VA CON LA','*MIA* *MACCHINA*'],F,104,CR,2.0,450,acc=AM)
+    if t<1.85: caption(c,t+1.2,['UN UOMO CON','LA *MIA* *FACCIA*'],F,122,CR,0,460,acc=RD)
+    else: caption(c,t,['MI HA RUBATO','LA *MACCHINA*'],F,122,CR,1.85,460,acc=AM)
 def navi(c,t,d):
     on=ss(1.0,1.25,t)*(1 if t>1.5 or int(t*24)%3 else .35)
     c.save(); cam(c,1.25,540,900,760); room(c,t+9); c.restore(); c.set_source_rgba(0,0,0,.66); c.paint()
@@ -102,20 +91,21 @@ def navi(c,t,d):
     c.arc(790,1040,56,0,7); c.set_source_rgb(*AM); c.fill(); poly(c,[(756,1042),(790,1008),(824,1042)],NV); c.rectangle(766,1040,48,28); c.set_source_rgb(*NV); c.fill()
     u=cl((t-1.2)/6); X,Y=250+190*u,1250-34*u; c.arc(X,Y,34+30*pu,0,7); c.set_source_rgba(*RD,.45*(1-pu)); c.fill(); c.arc(X,Y,28,0,7); c.set_source_rgb(*RD); c.fill(); c.arc(X,Y,12,0,7); c.set_source_rgb(*CR); c.fill()
     rr(c,180,790,470,190,26); c.set_source_rgb(*hx('071A1E')); c.fill(); text(c,'IL PROSSIMO',215,862,'Inter Display',54,TL,1,True,'l'); text(c,'3 min',215,950,'Inter Display',84,CR,1,True,'l')
-    a_=ss(5.95,6.15,t); rr(c,180,1296,720,86,24); c.set_source_rgba(*RD,a_); c.fill(); text(c,'Fatti vedere.',540,1355,'Inter Display',48,NV,a_,True)
+    a_=ss(5.0,5.2,t); rr(c,180,1296,720,86,24); c.set_source_rgba(*RD,a_); c.fill(); text(c,'Fatti vedere.',540,1355,'Inter Display',48,NV,a_,True)
     c.pop_group_to_source(); c.paint_with_alpha(on); c.restore(); c.restore()
     shade(c,.6,700); tag(c,T,3,F,CR)
     if t<2.75: caption(c,t,['SUL TAVOLO SI ACCENDE','UN *NAVIGATORE*'],F,92,CR,.15,440,acc=AM)
-    elif t<5.85: caption(c,t,['«IL *PROSSIMO*','TRA 3 *MINUTI*»'],F,108,CR,3.05,450,acc=AM)
-    else: caption(c,t,['«FATTI *VEDERE*»'],F,122,CR,5.92,465,acc=RD)
+    elif t<4.95: caption(c,t,['«IL *PROSSIMO*','TRA 3 *MINUTI*»'],F,108,CR,3.15,450,acc=AM)
+    else: caption(c,t,['«FATTI *VEDERE*»'],F,122,CR,5.0,465,acc=RD)
 def scelta(c,t,d):
-    fl=.35 if 3.8<t<4.7 and int(t*14)%4==0 else 1
+    fl=.35 if 3.0<t<3.9 and int(t*14)%4==0 else 1
     c.save(); cam(c,1.02+.012*t,560,940,930); room(c,t+18,0,fl,.15+.85*cl(t/d)); c.restore()
     if fl<1: c.set_source_rgba(0,0,0,.45); c.paint()
     g=C.LinearGradient(0,1020,0,1330); g.add_color_stop_rgba(0,0,0,0,0); g.add_color_stop_rgba(1,0,0,0,.70); c.set_source(g); c.rectangle(0,1020,W,900); c.fill()
     shade(c,.72,800); tag(c,T,3,F,CR); caption(c,t,['CHE *FACCIO?*'],F,100,CR,.18,440,acc=AM)
     # navigatore sul tavolo
     vgrad(c,1560,H,[(0,hx('4A3220')),(1,hx('120B07'))]); glow(c,540,1610,420,TL,.3,.6); rr(c,390,1510,300,190,24); c.set_source_rgb(*hx('0B0D12')); c.fill(); rr(c,404,1524,272,162,16); c.set_source_rgb(*hx('12343A')); c.fill(); text(c,'2 min',540,1632,'Inter Display',78,CR,1,True)
-    choices(c,t,['VADO ALLA','FINESTRA E SALUTO'],['SPENGO TUTTE','LE LUCI'],F,AM,TL,NV,ts=(1.2,3.8))
-    if t>5.6: text(c,'Scrivi A o B nei commenti',CX,560,F,56,(1,1,1),ss(5.6,5.9,t)); text(c,'Il seguito tra 3 giorni',CX,630,F,42,CR,.8*ss(6.0,6.3,t))
-run('v',[(1.95,chiavi),(4.55,dentro),(3.8,fuori),(6.95,navi),(8.75,scelta)])
+    choices(c,t,['VADO ALLA','FINESTRA E SALUTO'],['SPENGO TUTTE','LE LUCI'],F,AM,TL,NV,ts=(.85,2.95))
+    (caption(c,t,['*Una* *delle* *due* *è* *una* *trappola*'],F,58,RD,.45,550,acc=hx('FF7A6B')) if t<4.8 else None)
+    if t>4.8: text(c,'COMMENTA A o B',CX,570,F,84,(1,1,1),ss(4.8,5.0,t)); text(c,'Seguimi: il finale esce giovedì',CX,645,F,44,CR,.9*ss(5.2,5.5,t))
+run('v',[(4.0,fuori),(1.75,dentro),(6.15,navi),(7.5,scelta)])

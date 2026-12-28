@@ -1,0 +1,15 @@
+# Numeri per episodio
+Formato: vecchio = apertura con riassunto, 19-27 s; nuovo = regole del 28/12/2026. Voti = commenti veri, senza la pagina.
+Rilevati il 28/12/2026 alle 14:38 (bivio/ep1 ha 6 giorni, domani/ep2 meno di uno: non confrontabili alla pari).
+
+| Episodio | Uscita | Formato | Visualizzazioni | Salta nei primi 3 s | Secondi medi | Durata | Mi piace |
+|---|---|---|---|---|---|---|---|
+| bivio/ep1 | 22/12 | vecchio | 2934 | 46,0% | 11,9 | 26 | 98 |
+| piano9/ep1 | 23/12 | vecchio | 468 | 56,0% | 7,7 | 22 | 16 |
+| domani/ep1 | 24/12 | vecchio | 506 | 59,6% | 6,5 | 19 | 10 |
+| bivio/ep2 | 25/12 | vecchio | 1416 | 51,2% | 9,1 | 26 | 32 |
+| piano9/ep2 | 26/12 | vecchio | 998 | 45,3% | 10,6 | 26 | 43 |
+| domani/ep2 | 27/12 | vecchio | 239 | 63,9% | 6,1 | 25 | 9 |
+
+Follower: 57 il 22/12, 71 il 28/12.
+bivio/ep3 (28/12) e' il primo episodio nel formato nuovo.
