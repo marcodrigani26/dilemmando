@@ -60,13 +60,18 @@
     "A": 1,
     "B": 0
    },
-   "scelta": "A"
+   "scelta": "A",
+   "risposte": 1
   },
   "piano9/ep2": {
    "A": "apro la porta",
    "B": "prendo l'ascensore",
    "post_id": "6b2eea02040681de24fb63be",
-   "voti": null
+   "voti": {
+    "A": 2,
+    "B": 1
+   },
+   "scelta": "A"
   },
   "domani/ep2": {
    "A": "la spengo",
@@ -78,6 +83,12 @@
    "A": "vado alla finestra e saluto",
    "B": "spengo tutte le luci",
    "post_id": "6b318d37c03b7462752169bd",
+   "voti": null
+  },
+  "piano9/ep3": {
+   "A": "mi tolgo le scarpe",
+   "B": "mi siedo, ma con le scarpe",
+   "post_id": "6b32de19c1b81f98e18edfda",
    "voti": null
   }
  },
