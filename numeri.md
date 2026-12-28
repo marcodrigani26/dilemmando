@@ -11,5 +11,7 @@ Rilevati il 28/12/2026 alle 14:38 (bivio/ep1 ha 6 giorni, domani/ep2 meno di uno
 | piano9/ep2 | 26/12 | vecchio | 998 | 45,3% | 10,6 | 26 | 43 |
 | domani/ep2 | 27/12 | vecchio | 239 | 63,9% | 6,1 | 25 | 9 |
 
+Voti veri al 28/12, escluso l'account personale dell'utente: bivio/ep1 11, piano9/ep1 3, domani/ep1 3, bivio/ep2 0, piano9/ep2 2, domani/ep2 1.
+
 Follower: 57 il 22/12, 71 il 28/12.
 bivio/ep3 (28/12) e' il primo episodio nel formato nuovo.

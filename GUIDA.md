@@ -20,7 +20,7 @@ La sera del 2 gennaio 2027, dopo l'episodio: preparare in `prodotti/` la bozza d
 - **Titoli**: quelli mostrati al pubblico sono in stato.json > titoli (le cartelle bivio, piano9 e domani sono solo nomi interni). Un titolo nuovo deve nominare la cosa concreta che si vede o si sente nei primi secondi (un oggetto, un luogo, un ordine), capirsi da solo ed essere di 1-3 parole. Niente titoli astratti.
 
 ## Regole per i numeri (dal 28 dicembre 2026, valgono piu' delle abitudini precedenti)
-Dati dei primi 6 episodi: guardati in media 6-12 s su 19-27; dal 45 al 64% salta nei primi 3 s; chi vota all'ep1 non torna a votare. Quindi **ogni episodio e' visto quasi solo da persone nuove**.
+Dati dei primi 6 episodi: guardati in media 6-12 s su 19-27; dal 45 al 64% salta nei primi 3 s; degli 11 votanti esterni del primo video solo 2 hanno votato anche altrove, nessuno dopo il 25/12. Quindi **ogni episodio e' visto quasi solo da persone nuove**.
 - **Apertura**: la prima frase (detta e scritta) e' la cosa piu' strana dell'episodio, in prima persona, capibile da chi non ha visto nulla. Vietato aprire con "Avete scelto..." o con il conteggio dei voti: la scelta vincente va in una riga piccola nella seconda scena ("Ha vinto la A: ...").
 - **Primo fotogramma**: si vede gia' la cosa strana (una figura, un oggetto fuori posto), con la scritta intera e un suono secco. Niente paesaggi vuoti.
 - **Autonomo**: in due frasi deve essere chiaro chi e' in pericolo e cosa rischia. Niente riferimenti a episodi passati che non si capiscono.
