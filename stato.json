@@ -85,5 +85,10 @@
   "bivio": "Il navigatore",
   "piano9": "Il nono piano",
   "domani": "Non salire"
+ },
+ "enigmi": {
+  "ora_uscita": "13:00 Europe/Rome",
+  "primo_giorno": "2027-01-03",
+  "usciti": {}
  }
 }
