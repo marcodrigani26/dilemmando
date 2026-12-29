@@ -17,3 +17,6 @@ Follower: 57 il 22/12, 71 il 28/12.
 bivio/ep3 (28/12) e' il primo episodio nel formato nuovo.
 Condivisioni al 28/12 sera: bivio/ep1 33, piano9/ep1 24, domani/ep1 24, bivio/ep2 24, piano9/ep2 2, domani/ep2 24.
 bivio/ep3 va segnato la sera del 29/12, quando ha piu' di 24 ore.
+
+Nota 29/12: bivio/ep3 (19 s) dopo 16 ore: 166 visualizzazioni, salta 54,8%, 6,8 s medi, 0 voti (riga definitiva la sera del 29/12). Da piano9/ep3 formato "45 s".
+Condivisioni: molte vengono dall'utente che manda il video a un gruppo di amici (circa 24 a video): non usarle per giudicare un episodio.
