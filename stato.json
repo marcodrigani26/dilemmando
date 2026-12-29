@@ -71,7 +71,8 @@
     "A": 2,
     "B": 1
    },
-   "scelta": "A"
+   "scelta": "A",
+   "risposte": 3
   },
   "domani/ep2": {
    "A": "la spengo",
@@ -93,6 +94,12 @@
    "A": "mi tolgo le scarpe",
    "B": "mi siedo, ma con le scarpe",
    "post_id": "6b32de19c1b81f98e18edfda",
+   "voti": null
+  },
+  "domani/ep3": {
+   "A": "gli do la lampada",
+   "B": "la tengo e remo da solo",
+   "post_id": null,
    "voti": null
   }
  },
