@@ -77,7 +77,11 @@
    "A": "la spengo",
    "B": "la tengo accesa",
    "post_id": "6b303b7e63437a5f85d42bd5",
-   "voti": null
+   "voti": {
+    "A": 2,
+    "B": 0
+   },
+   "scelta": "A"
   },
   "bivio/ep3": {
    "A": "vado alla finestra e saluto",
